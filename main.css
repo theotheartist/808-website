@@ -1,0 +1,32 @@
+html {
+    background-color: black;
+    color: white
+}
+
+a {
+    color:azure;
+}
+
+a:hover, a:active {
+    color: lightblue;
+}
+
+div {
+    background-color: darkblue;
+}
+
+#papa {
+    background-color: darkred;
+}
+
+table, th, td {
+    border: 1px solid white;
+    border-collapse: collapse;
+    padding: 10px;
+}
+
+#yuk {
+    border: 0px;
+    border-collapse: separate;
+    padding: 10px;
+}

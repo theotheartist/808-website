@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="808 DTP">
+    <meta name="description" content="808 DTP - A full service entertainment company based in Accra, Ghana.">
+    <title>Services | 808 DTP</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+    <fieldset>
+
+    <legend><h2>Subscriber Information</h2></legend>
+    
+    <form action="get" method="get">
+
+        <table id="yuk">
+
+            <tr>
+                <td>
+                    <label for="firstname">First name</label>
+                </td>
+                <td>
+                    <input type="text" id="firstname" name="firstname" placeholder="Jane" autocomplete="on" required autofocus>
+                </td>           
+            </tr>
+            <tr>
+                <td>
+                    <label for="lastname">Last name</label>
+                </td>
+                <td>
+                    <input type="text" id="lastname" name="lastname" placeholder="doe" autocomplete="on" required>
+                </td>            
+            </tr>
+            <tr>
+                <td>
+                    <label for="password">Password</label>
+                </td>
+                <td>
+                    <input type="password" id="password" name="password" placeholder="P@$$W0rd" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="purchaseQty">Purchase Quantity</label>
+                </td>
+                <td>
+                    <input type="number" id="purchaseQty" name="purchaseQty" placeholder="1" required>
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend><h2>Payment Information</h2></legend>
+
+    <form action="get" method="get">
+        <label for="paymentMethod">Payment Method</label>
+        <select name="paymentMethod" id="paymentMethod">
+            <optgroup label="Bank Cards">
+                <option value="visa">Visa</option>
+                <option value="mastercard">MasterCard</option>
+            </optgroup>
+            <optgroup label="Other Methods">    
+                <option value="mobilemoney">Mobile Money</option>
+                <option value="paypal">PayPal</option>
+            </optgroup>
+        </select>
+
+    </form>
+    </fieldset>
+
+    <fieldset>
+        <legend><h2>Subscribe</h2></legend>
+        <form action="get" method="get">
+            
+            <p>
+                <input type="radio" id="Monthly" name="subscribe" value="yes">
+                <label for="Monthly"> Monthly payment - $14.99 </label><br>
+            </p>
+            <p>
+                <input type="radio" id="Quarterly" name="subscribe" value="yes">
+                <label for="Quarterly"> Quarterly payment - $39.99 </label><br>
+            </p>
+            <p>
+                <input type="radio" id="Yearly" name="subscribe" value="yes">
+                <label for="Yearly"> Annual payment - $149.99 </label><br>
+            </p>
+            <button type="submit">Submit</button>
+        </form>
+    </fieldset>
+</body>
+</html>
